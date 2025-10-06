@@ -1,37 +1,73 @@
-#AI Image Generator using Dall-e
-![CxkQw5jSt836ejKfSixSAP-1200-80](https://user-images.githubusercontent.com/95157270/236364708-82383d9a-3f89-460b-9c92-9c879e72470a.jpg)
+# 🧠 AI Image Generator using DALL·E
 
-important notes : use your own api key from dall-e
+![AI Image Generator Banner](https://user-images.githubusercontent.com/95157270/236364708-82383d9a-3f89-460b-9c92-9c879e72470a.jpg)
 
-This is a web-based project that allows users to generate unique and creative images using OpenAI's Dall-e image generator. The project is built using HTML, CSS, and JavaScript.
+🎨 A simple yet powerful **AI Image Generator** built using **OpenAI’s DALL·E API**, **HTML**, **CSS**, and **JavaScript**.  
+Generate creative, unique, and high-quality AI images directly from your browser.
 
-Features
+---
 
-Generate unique and creative images using Dall-e
-Customize image parameters such as size, orientation, and style
-Save generated images to the local machine
-Installation
-To use the AI Image Generator using Dall-e, simply clone or download the repository to your local machine. No installation is required.
+## 🌐 Live Demo  
+🚀 **[View Live on Vercel](https://image-generator-ruchi.vercel.app/)**  
+*(Replace this link with your actual deployed Vercel URL if it differs.)*
 
-Usage
+---
 
-Open the index.html file in your preferred browser to access the web-based AI Image Generator. Once the page loads, follow these steps:
+## ⚠️ Important Notes  
+👉 You **must use your own OpenAI API key** from the [OpenAI Platform](https://platform.openai.com/api-keys).  
+Never commit your key to GitHub — store it securely (e.g., in a `.env` file).
 
-Enter a description of the image you want to generate in the "Description" field. This could be anything from "a green bird with a red beak" to "a purple dragon riding a bicycle".
-Choose the image size and orientation using the dropdown menus.
-Select a style for your image using the "Style" dropdown menu.
-Click the "Generate" button to generate your image.
-Once the image has been generated, you can save it to your local machine by clicking the "Save Image" button.
+---
 
+## ✨ Features
+
+- 🖼️ Generate **unique and creative images** using OpenAI's DALL·E  
+- ⚙️ Customize image **size, orientation, and style**  
+- 💾 **Save generated images** directly to your local machine  
+- 🌈 Clean, responsive, and easy-to-use web UI  
+
+---
+
+## 💻 Installation
+
+No installation is required!  
+Simply **clone or download** the repository to your local machine:
+
+```bash
+git clone https://github.com/ruchidewangan2901/Image-Generator.git
+cd Image-Generator
+🚀 Usage
+Open the index.html file in your browser.
+
+In the text box labeled "Description", enter what you want to generate (e.g.,
+
+“a purple dragon riding a bicycle”)
+
+Choose:
+
+🖼️ Image Size
+
+📐 Orientation
+
+🎭 Style
+
+Click Generate to create your image.
+
+Once generated, click Save Image to download it locally.
+
+🧩 Example Output
 AI GENERATED IMAGE
 
-Credits
+(Add a sample screenshot of a generated image here)
 
-This project uses the OpenAI Dall-e API to generate images.
+⚙️ Environment Setup (Optional, for local API use)
+If your project uses JavaScript with API calls, create a .env file and add:
 
-The project is built using HTML, CSS, and JavaScript.
+bash
+Copy code
+OPENAI_API_KEY=your_openai_api_key_here
+Then in your JavaScript:
 
-License
-
-This project is licensed under the MIT License.See the LICENSE file for details.
-
+js
+Copy code
+const OPENAI_API_KEY = process.env.OPENAI_API_KEY;
